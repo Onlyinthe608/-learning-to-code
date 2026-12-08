@@ -1,1 +1,1 @@
-console.log("hello world!")
+console.log("whats this :O a code?")
